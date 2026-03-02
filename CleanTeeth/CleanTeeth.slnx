@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="CleanTeeth.Domain/CleanTeeth.Domain.csproj" Id="22c9c8e0-62ac-421e-9223-3f67dd59a0fd" />
+  </Folder>
+  <Folder Name="/infrastructure/" />
+  <Folder Name="/Tests/" />
+  <Folder Name="/UI/" />
+  <Folder Name="/UI/API/" />
+</Solution>
